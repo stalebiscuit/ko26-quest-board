@@ -103,7 +103,7 @@
     ],
     [
      "25",
-     "MISH & Dead X - ID"
+     "MISH & Dead X - PRAISE THE BASS"
     ],
     [
      "26",
@@ -150,7 +150,43 @@
     "id": "a-YLemmTB68",
     "dur": "58:48"
    },
-   "cues": null
+   "cues": [
+    0,
+    37,
+    149,
+    254,
+    396,
+    452,
+    524,
+    658,
+    798,
+    899,
+    1032,
+    1129,
+    1194,
+    1274,
+    1410,
+    1469,
+    1592,
+    1725,
+    1838,
+    1892,
+    2003,
+    2068,
+    2121,
+    2266,
+    2347,
+    2421,
+    2563,
+    2717,
+    2853,
+    2917,
+    2988,
+    3129,
+    3221,
+    3325,
+    3461
+   ]
   },
   {
    "event": "wasteLAND, EDC Las Vegas, United States",
@@ -1135,6 +1171,31 @@
    "proof": "https://soundcloud.com/anderex/woops-edit-free-dl",
    "yt": null,
    "was": "unreleased"
+  },
+  {
+   "artist": "MISH & Dead X",
+   "title": "PRAISE THE BASS",
+   "plays": 1,
+   "sets": [
+    0
+   ],
+   "spotify": "https://open.spotify.com/track/50RwsD9FAFHDOfPccMPmux",
+   "sp": "50RwsD9FAFHDOfPccMPmux",
+   "album": {
+    "id": "2iATxLkpn020nrz1bKyICI",
+    "name": "PRAISE THE BASS",
+    "type": "single"
+   },
+   "release_date": "2026-11-05",
+   "yt": {
+    "id": "_v3Oqr7D71I",
+    "channel": "Dirty Workz",
+    "dur": 167
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/50RwsD9FAFHDOfPccMPmux",
+   "sp_title": "Mish, Dead X - PRAISE THE BASS",
+   "was": "unreleased"
   }
  ],
  "unreleased": [
@@ -1351,15 +1412,14 @@
   {
    "artist": "MISH & Dead X",
    "title": "ID",
-   "plays": 2,
+   "plays": 1,
    "sets": [
-    0,
     1
    ],
    "kind": "ID",
    "ref": {
-    "label": "Dirty Works 20 Years Tour, Dropzone Festival, Club Papaya Zrće, Croatia (2026-07-06)",
-    "url": "https://1001.tl/2t2wzt89"
+    "label": "wasteLAND, EDC Las Vegas, United States (2026-05-16)",
+    "url": "https://1001.tl/2kn5uw31"
    },
    "checked": [
     "spotify",
@@ -1582,5 +1642,5 @@
   }
  ],
  "unknown_ids": 1,
- "own_note": "1 unidentified ID track(s) played in their sets were left out (can't be attributed). The Dropzone 2026 video is the official Dirty Workz upload, premiering 6 Oct 2026."
+ "own_note": "1 unidentified ID track(s) played in their sets were left out (can't be attributed). The Dropzone 2026 video is the official Dirty Workz upload (premiered 6 Oct 2026); its cues come from the timestamped tracklist in that upload, which names track 25 (an ID on 1001Tracklists) as MISH & Dead X - PRAISE THE BASS, released 5 Nov 2026. The MISH & Dead X ID at EDC Las Vegas is not confirmed to be the same track, so it stays an ID."
 }

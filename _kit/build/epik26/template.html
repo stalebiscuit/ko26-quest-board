@@ -1724,7 +1724,7 @@ const tidyNote = t => String(t).replace(/\b(\d+)\b([^.()]*?)\(s\)/g, (m, n, mid)
 function renderSheetList(){
   const s = curSlot(); if(!s) return;
   const a = artistOf();
-  const m = (a.sets || []).filter(x => !x.extra).length; // "in n of m sets" counts the sets the track lists were built from
+  const m = (a.sets || []).filter(x => !x.extra || (x.tracks && x.tracks.length)).length; // "in n of m sets" counts the sets the track lists were built from (a YouTube-only set counts once it has a tracklist)
   const q = sheetState.q.trim().toLowerCase();
   const match = k => (!q || k.toLowerCase().includes(q)) && (!krOnly || isKr(s.artist, k));
   const none = () => `<p class="empty">${q ? `nothing matches “${esc(sheetState.q)}”${krOnly ? " in your KR songs" : ""}.` : "no KR songs in this list yet. tap <b>KR</b> on a track."}</p>`;

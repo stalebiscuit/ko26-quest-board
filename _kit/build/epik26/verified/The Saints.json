@@ -260,11 +260,11 @@
     ]
    ],
    "video": {
-    "id": "u2n0ehDfZC0",
-    "dur": "28:53"
+    "id": "yiNW06dBTAM",
+    "dur": "29:13"
    },
    "cues": null,
-   "video_note": "fan recording"
+   "video_note": "official Intents Festival upload (29 Oct 2026); no timestamps"
   },
   {
    "event": "Midnight Mafia The Empire State, Sydney Showground, Australia",
@@ -937,6 +937,50 @@
    "proof": "https://open.spotify.com/track/2GgaAKrlQTWv8vir9FWMtc",
    "sp_title": "The Saints - Sweet Nothing",
    "new": true
+  },
+  {
+   "artist": "The Saints & Mutilator",
+   "title": "KICKPONG",
+   "plays": 0,
+   "sets": [],
+   "spotify": "https://open.spotify.com/track/4gwCiRljRZCWp2oqCBW8GJ",
+   "sp": "4gwCiRljRZCWp2oqCBW8GJ",
+   "album": {
+    "id": "7JqplJtsiA0oypELsRAkXu",
+    "name": "KICKPONG",
+    "type": "single"
+   },
+   "release_date": "2026-10-23",
+   "yt": {
+    "id": "N0qcRMoo5sQ",
+    "channel": "Dirty Workz",
+    "dur": 145
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/4gwCiRljRZCWp2oqCBW8GJ",
+   "sp_title": "The Saints, Mutilator - KICKPONG"
+  },
+  {
+   "artist": "The Saints & Resensed",
+   "title": "What Is This Called",
+   "plays": 0,
+   "sets": [],
+   "spotify": "https://open.spotify.com/track/16cXHTWpuu40XzrhW4rX1x",
+   "sp": "16cXHTWpuu40XzrhW4rX1x",
+   "album": {
+    "id": "1fgDGl84yoUw4MhRGlu4uX",
+    "name": "What Is This Called",
+    "type": "single"
+   },
+   "release_date": "2026-11-20",
+   "yt": {
+    "id": "QR42HYGDfBE",
+    "channel": "Dirty Workz",
+    "dur": 144
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/16cXHTWpuu40XzrhW4rX1x",
+   "sp_title": "The Saints, Resensed - What Is This Called"
   }
  ],
  "unreleased": [
@@ -1481,5 +1525,5 @@
   }
  ],
  "unknown_ids": 0,
- "own_note": "Several set tracks (Empire State, Dare To Dream, Walking On A Holy Dream, On The Move, Turn Down For Zaag, V.I.P, Let You Down, All The Way) are not on Spotify, Deezer, SoundCloud or YouTube, so they are listed as unreleased. The Intents 2026 video is a fan recording. The Midnight Mafia and Dropzone sets have no full recording on YouTube. The live edits of released songs (Holy Madness, Feel It, Be My Lover, The Alarm, Say My Name) stay unreleased because only the original versions are out."
+ "own_note": "Several set tracks (Empire State, Dare To Dream, Walking On A Holy Dream, On The Move, Turn Down For Zaag, V.I.P, Let You Down, All The Way) are not on Spotify, Deezer, SoundCloud or YouTube, so they are listed as unreleased. The Intents 2026 set now uses the official Intents Festival video. The Midnight Mafia and Dropzone sets have no full recording on YouTube. The live edits of released songs (Holy Madness, Feel It, Be My Lover, The Alarm, Say My Name) stay unreleased because only the original versions are out. New since October: 'KICKPONG' with Mutilator (23 Oct; also on Mutilator's Rave Reactor EP) and 'What Is This Called' with Resensed (20 Nov). The 'Mutilator & The Saints - ID' may or may not be KICKPONG; no tracklist confirms it, so it stays an ID. The other unreleased tracks are still not on Spotify. December check (10 Dec 2026): 1001Tracklists could not be reached (bot check on every request), so newer 1001TL tracklists may be missing; Spotify and YouTube were re-checked."
 }

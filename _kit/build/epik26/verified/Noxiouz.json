@@ -1306,6 +1306,129 @@
    "proof": "https://open.spotify.com/track/2rwUtvQidwaTYBbTnTYupM",
    "sp_title": "Noxiouz - Daydreaming - Live Edit",
    "new": true
+  },
+  {
+   "artist": "N-Vitral pres. BOMBSQUAD & Noxiouz",
+   "title": "Say My Name",
+   "plays": 2,
+   "sets": [
+    0,
+    3
+   ],
+   "spotify": "https://open.spotify.com/track/62byO8jHiDh08ad9SkSgCW",
+   "sp": "62byO8jHiDh08ad9SkSgCW",
+   "album": {
+    "id": "2DSoYkAHx8js4aMSoO2B26",
+    "name": "SAY MY NAME",
+    "type": "single"
+   },
+   "release_date": "2026-11-13",
+   "yt": {
+    "id": "gcRP9xrwxr8",
+    "channel": "N-Vitral - Topic",
+    "dur": 184
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/62byO8jHiDh08ad9SkSgCW",
+   "sp_title": "N-Vitral, Noxiouz, BOMBSQUAD - SAY MY NAME",
+   "was": "unreleased"
+  },
+  {
+   "artist": "Radical Redemption & Noxiouz",
+   "title": "Light The Fuse",
+   "plays": 2,
+   "sets": [
+    0,
+    3
+   ],
+   "spotify": "https://open.spotify.com/track/0EcGpi6rnYfvXgNeGl5o2f",
+   "sp": "0EcGpi6rnYfvXgNeGl5o2f",
+   "album": {
+    "id": "0tpCwaZriDvyomKBLAVhrm",
+    "name": "The Prophecy of Chaos E.P.",
+    "type": "single"
+   },
+   "release_date": "2026-10-30",
+   "yt": {
+    "id": "gcQPMAiukTE",
+    "channel": "Radical Redemption",
+    "dur": 168
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/0EcGpi6rnYfvXgNeGl5o2f",
+   "sp_title": "Radical Redemption, Noxiouz - Light The Fuse",
+   "was": "unreleased"
+  },
+  {
+   "artist": "Radical Redemption & Noxiouz",
+   "title": "The Prophecy Of Chaos",
+   "plays": 1,
+   "sets": [
+    0
+   ],
+   "spotify": "https://open.spotify.com/track/1R8xjmLlMVMoKZyfaNSZ6L",
+   "sp": "1R8xjmLlMVMoKZyfaNSZ6L",
+   "album": {
+    "id": "0tpCwaZriDvyomKBLAVhrm",
+    "name": "The Prophecy of Chaos E.P.",
+    "type": "single"
+   },
+   "release_date": "2026-10-30",
+   "yt": {
+    "id": "EYmb2V-UlHk",
+    "channel": "Radical Redemption",
+    "dur": 155
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/1R8xjmLlMVMoKZyfaNSZ6L",
+   "sp_title": "Radical Redemption, Noxiouz - The Prophecy of Chaos",
+   "was": "unreleased"
+  },
+  {
+   "artist": "Dr. Peacock",
+   "title": "Trip To Valhalla (Noxiouz & Satirized Remix)",
+   "plays": 1,
+   "sets": [
+    0
+   ],
+   "spotify": "https://open.spotify.com/track/1xhADabUZGPhRGY4WFBvxd",
+   "sp": "1xhADabUZGPhRGY4WFBvxd",
+   "album": {
+    "id": "2YdLZ1lzuBaHcFLexZsGWk",
+    "name": "Trip to Valhalla (Noxiouz & Satirized Remix)",
+    "type": "single"
+   },
+   "release_date": "2026-11-27",
+   "yt": {
+    "id": "mYI-OL1jxXg",
+    "channel": "Dr. Peacock",
+    "dur": 167
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/1xhADabUZGPhRGY4WFBvxd",
+   "sp_title": "Dr. Peacock, Noxiouz, Satirized - Trip to Valhalla - Noxiouz & Satirized Remix",
+   "was": "unreleased"
+  },
+  {
+   "artist": "The Dark Horror & Jacksko",
+   "title": "NAAR DE RAVE",
+   "plays": 1,
+   "sets": [
+    2
+   ],
+   "spotify": "https://open.spotify.com/track/0ezKlAwuValc4oeJLVcYGe",
+   "sp": "0ezKlAwuValc4oeJLVcYGe",
+   "album": {
+    "id": "04NAzAnjuK7vQvahkSeFYm",
+    "name": "DARK TEMPO",
+    "type": "album"
+   },
+   "release_date": "2026-10-14",
+   "yt": null,
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/0ezKlAwuValc4oeJLVcYGe",
+   "sp_title": "The Dark Horror, Jacksko - NAAR DE RAVE",
+   "was": "unreleased"
   }
  ],
  "unreleased": [
@@ -1322,46 +1445,6 @@
     "url": "https://1001.tl/2uy3j6qk"
    },
    "checked": [],
-   "clip": null
-  },
-  {
-   "artist": "N-Vitral pres. BOMBSQUAD & Noxiouz",
-   "title": "Say My Name",
-   "plays": 2,
-   "sets": [
-    0,
-    3
-   ],
-   "kind": "unreleased",
-   "ref": {
-    "label": "The Gathering, Black Stage, Defqon.1, Netherlands (2026-06-25)",
-    "url": "https://1001.tl/1nsq6j3t"
-   },
-   "checked": [
-    "spotify",
-    "soundcloud",
-    "youtube"
-   ],
-   "clip": null
-  },
-  {
-   "artist": "Radical Redemption & Noxiouz",
-   "title": "Light The Fuse",
-   "plays": 2,
-   "sets": [
-    0,
-    3
-   ],
-   "kind": "unreleased",
-   "ref": {
-    "label": "The Gathering, Black Stage, Defqon.1, Netherlands (2026-06-25)",
-    "url": "https://1001.tl/1nsq6j3t"
-   },
-   "checked": [
-    "spotify",
-    "soundcloud",
-    "youtube"
-   ],
    "clip": null
   },
   {
@@ -1424,44 +1507,6 @@
    "ref": {
     "label": "The Dark Horror & Noxiouz @ The Opening, Dynamite, Intents Festival, Netherlands (2026-06-07)",
     "url": "https://1001.tl/2wufyl01"
-   },
-   "checked": [
-    "spotify",
-    "soundcloud",
-    "youtube"
-   ],
-   "clip": null
-  },
-  {
-   "artist": "Radical Redemption & Noxiouz",
-   "title": "The Prophecy Of Chaos",
-   "plays": 1,
-   "sets": [
-    0
-   ],
-   "kind": "unreleased",
-   "ref": {
-    "label": "The Gathering, Black Stage, Defqon.1, Netherlands (2026-06-25)",
-    "url": "https://1001.tl/1nsq6j3t"
-   },
-   "checked": [
-    "spotify",
-    "soundcloud",
-    "youtube"
-   ],
-   "clip": null
-  },
-  {
-   "artist": "Dr. Peacock",
-   "title": "Trip To Valhalla (Noxiouz & Satirized Remix)",
-   "plays": 1,
-   "sets": [
-    0
-   ],
-   "kind": "unreleased",
-   "ref": {
-    "label": "The Gathering, Black Stage, Defqon.1, Netherlands (2026-06-25)",
-    "url": "https://1001.tl/1nsq6j3t"
    },
    "checked": [
     "spotify",
@@ -1549,25 +1594,6 @@
   {
    "artist": "Lekkerfaces & Mind Compressor",
    "title": "FA TI CO (Ohcazzothisisthe Remix)",
-   "plays": 1,
-   "sets": [
-    2
-   ],
-   "kind": "unreleased",
-   "ref": {
-    "label": "Lekkerfaces & Noxiouz & Satirized & The Dark Horror @ Dynamite Live, Mainstage, Intents Festival, Netherlands (2026-06-06)",
-    "url": "https://1001.tl/2uydcyt1"
-   },
-   "checked": [
-    "spotify",
-    "soundcloud",
-    "youtube"
-   ],
-   "clip": null
-  },
-  {
-   "artist": "The Dark Horror & Jacksko",
-   "title": "NAAR DE RAVE",
    "plays": 1,
    "sets": [
     2
@@ -1772,5 +1798,5 @@
   }
  ],
  "unknown_ids": 0,
- "own_note": "Includes the shared Dynamite sets (with The Dark Horror, Lekkerfaces and Satirized); the REBiRTH set is his Catalyst show. Two extra YouTube recordings without tracklists: the Catalyst live set at Knockout Outdoor 2026 (fan recording, uploaded together with The Dope Doctor's set) and Reverze 2026 with Satirized. Tracks by the other Dynamite artists that are not on Spotify are listed as unreleased."
+ "own_note": "Includes the shared Dynamite sets (with The Dark Horror, Lekkerfaces and Satirized); the REBiRTH set is his Catalyst show. Two extra YouTube recordings without tracklists: the Catalyst live set at Knockout Outdoor 2026 (fan recording, uploaded together with The Dope Doctor's set) and Reverze 2026 with Satirized. Tracks by the other Dynamite artists that are not on Spotify are listed as unreleased. Say My Name, Light The Fuse, The Prophecy Of Chaos, the Trip To Valhalla remix (all Oct-Nov 2026) and The Dark Horror & Jacksko's NAAR DE RAVE (on the DARK TEMPO album, 14 Oct 2026) are now out. Lekkerfaces' TSUNAMI only appears on Spotify as 'TSUNAMI (Hyper Outro)', not confirmed as the same version, so it stays unreleased. Dominator 2026 'The Catalyst' has an official upload (ts0vbBfTSqI, premiered 29 Oct 2026) but its event date isn't confirmed and there is no tracklist, so it isn't added yet."
 }

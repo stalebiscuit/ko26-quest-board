@@ -195,16 +195,137 @@
    },
    "cues": null,
    "extra": true
+  },
+  {
+   "event": "Project One | Full Set - Nukranox 2026",
+   "date": "2026-10-25",
+   "url": "https://www.youtube.com/watch?v=t9-c3t5o2Lk",
+   "tracks": [
+    [
+     "01",
+     "Project One Intro"
+    ],
+    [
+     "02",
+     "Move with the One"
+    ],
+    [
+     "03",
+     "Life Beyond Earth"
+    ],
+    [
+     "04",
+     "Love is Not Enough (Extended Edit)"
+    ],
+    [
+     "05",
+     "Interstellar (with Headhunterz – Jekyll and Hyde)"
+    ],
+    [
+     "06",
+     "Art of Creation"
+    ],
+    [
+     "07",
+     "Soul Searching"
+    ],
+    [
+     "08",
+     "The Upside Down"
+    ],
+    [
+     "09",
+     "Resurrection (Extended)"
+    ],
+    [
+     "10",
+     "Luminosity"
+    ],
+    [
+     "11",
+     "Million Miles"
+    ],
+    [
+     "12",
+     "Project 1 (feat. Eurielle) [Sound Rush Edit]"
+    ],
+    [
+     "13",
+     "Rate Reducer (Headhunterz Remix)"
+    ],
+    [
+     "14",
+     "The Story Unfolds"
+    ],
+    [
+     "15",
+     "It's an Edit"
+    ],
+    [
+     "16",
+     "Rise and Fall"
+    ],
+    [
+     "17",
+     "Raiders Of The Sun (Headhunterz Remix)"
+    ],
+    [
+     "18",
+     "Now and Never"
+    ],
+    [
+     "19",
+     "The Zero Hour"
+    ],
+    [
+     "20",
+     "Transforming"
+    ],
+    [
+     "21",
+     "Outro"
+    ]
+   ],
+   "video": {
+    "id": "t9-c3t5o2Lk",
+    "dur": "58:24"
+   },
+   "cues": [
+    0,
+    101,
+    327,
+    508,
+    693,
+    831,
+    999,
+    1197,
+    1402,
+    1663,
+    1800,
+    1898,
+    2034,
+    2156,
+    2297,
+    2543,
+    2791,
+    2965,
+    3135,
+    3222,
+    3459
+   ],
+   "extra": true,
+   "date_guess": true
   }
  ],
  "released": [
   {
    "artist": "Project One",
    "title": "The Story Unfolds",
-   "plays": 2,
+   "plays": 3,
    "sets": [
     0,
-    1
+    1,
+    4
    ],
    "sp": "3lUOtCvwx0Ji1w4H62cngQ",
    "spotify": "https://open.spotify.com/track/3lUOtCvwx0Ji1w4H62cngQ",
@@ -226,10 +347,11 @@
   {
    "artist": "Project One",
    "title": "Resurrection",
-   "plays": 2,
+   "plays": 3,
    "sets": [
     0,
-    2
+    2,
+    4
    ],
    "sp": "7IOKoeqoZtAOpya4fABmob",
    "spotify": "https://open.spotify.com/track/7IOKoeqoZtAOpya4fABmob",
@@ -251,10 +373,11 @@
   {
    "artist": "Project One",
    "title": "Luminosity",
-   "plays": 2,
+   "plays": 3,
    "sets": [
     0,
-    2
+    2,
+    4
    ],
    "sp": "3tsCJT6vwRpluXrK3XDdkb",
    "spotify": "https://open.spotify.com/track/3tsCJT6vwRpluXrK3XDdkb",
@@ -276,9 +399,10 @@
   {
    "artist": "Project One",
    "title": "The Upside Down",
-   "plays": 1,
+   "plays": 2,
    "sets": [
-    0
+    0,
+    4
    ],
    "spotify": "https://open.spotify.com/track/0Ruke6176pqWxtKyktLUOb",
    "source": "deezer",
@@ -300,9 +424,10 @@
   {
    "artist": "Project One",
    "title": "Life Beyond Earth",
-   "plays": 1,
+   "plays": 2,
    "sets": [
-    1
+    1,
+    4
    ],
    "spotify": "https://open.spotify.com/track/0LrWTspVs8iqsl65hkwN3P",
    "source": "deezer",
@@ -372,9 +497,10 @@
   {
    "artist": "Project One",
    "title": "It's An Edit",
-   "plays": 1,
+   "plays": 2,
    "sets": [
-    1
+    1,
+    4
    ],
    "sp": "1Ihy9QTVXij0kKwKr2ZmCm",
    "spotify": "https://open.spotify.com/track/1Ihy9QTVXij0kKwKr2ZmCm",
@@ -396,9 +522,10 @@
   {
    "artist": "Project One",
    "title": "Rate Reducer (Headhunterz Remix)",
-   "plays": 1,
+   "plays": 2,
    "sets": [
-    1
+    1,
+    4
    ],
    "sp": "5ZChknRtglrcCEHyIz9DoR",
    "spotify": "https://open.spotify.com/track/5ZChknRtglrcCEHyIz9DoR",
@@ -488,9 +615,10 @@
   {
    "artist": "Project One",
    "title": "Move With The One",
-   "plays": 1,
+   "plays": 2,
    "sets": [
-    2
+    2,
+    4
    ],
    "sp": "2MiwNiDqpQjeWa4Ajc0eLT",
    "spotify": "https://open.spotify.com/track/2MiwNiDqpQjeWa4Ajc0eLT",
@@ -560,9 +688,10 @@
   {
    "artist": "Project One",
    "title": "The Art Of Creation",
-   "plays": 1,
+   "plays": 2,
    "sets": [
-    2
+    2,
+    4
    ],
    "spotify": "https://open.spotify.com/track/2iZFcRfVvr8bwizCeyBzEz",
    "source": "deezer",
@@ -580,6 +709,33 @@
     "channel": "Headhunterz",
     "dur": 349
    }
+  },
+  {
+   "artist": "Project One",
+   "title": "Love Is Not Enough",
+   "plays": 3,
+   "sets": [
+    0,
+    2,
+    4
+   ],
+   "spotify": "https://open.spotify.com/track/5LD34OWrOAsPEMFnetdFGu",
+   "sp": "5LD34OWrOAsPEMFnetdFGu",
+   "album": {
+    "id": "7m0KZSdvMJhKcbX2wYDQ3D",
+    "name": "Love Is Not Enough",
+    "type": "single"
+   },
+   "release_date": "2026-11-20",
+   "yt": {
+    "id": "uWrpwaETlNA",
+    "channel": "Art of Creation and wildstyleznl",
+    "dur": 201
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/5LD34OWrOAsPEMFnetdFGu",
+   "sp_title": "Project One, Headhunterz, Wildstylez - Love Is Not Enough",
+   "was": "unreleased"
   }
  ],
  "unreleased": [
@@ -609,34 +765,11 @@
   },
   {
    "artist": "Project One",
-   "title": "Love Is Not Enough",
+   "title": "Soul Searching",
    "plays": 2,
    "sets": [
     0,
-    2
-   ],
-   "kind": "unreleased",
-   "ref": {
-    "label": "Aqua Color Fest Puebla, Mexico (2026-08-08)",
-    "url": "https://1001.tl/kd8shdt"
-   },
-   "checked": [
-    "spotify",
-    "soundcloud",
-    "youtube"
-   ],
-   "clip": {
-    "type": "youtube",
-    "url": "https://www.youtube.com/watch?v=J_yLjOfNmnc",
-    "yt_id": "J_yLjOfNmnc"
-   }
-  },
-  {
-   "artist": "Project One",
-   "title": "Soul Searching",
-   "plays": 1,
-   "sets": [
-    0
+    4
    ],
    "kind": "unreleased",
    "ref": {
@@ -657,9 +790,10 @@
   {
    "artist": "Project One",
    "title": "Million Miles",
-   "plays": 1,
+   "plays": 2,
    "sets": [
-    0
+    0,
+    4
    ],
    "kind": "unreleased",
    "ref": {
@@ -680,9 +814,10 @@
   {
    "artist": "Project One",
    "title": "Rise & Fall",
-   "plays": 1,
+   "plays": 2,
    "sets": [
-    0
+    0,
+    4
    ],
    "kind": "unreleased",
    "ref": {
@@ -703,9 +838,10 @@
   {
    "artist": "Project One",
    "title": "Transforming",
-   "plays": 1,
+   "plays": 2,
    "sets": [
-    0
+    0,
+    4
    ],
    "kind": "unreleased",
    "ref": {
@@ -931,5 +1067,5 @@
   }
  ],
  "unknown_ids": 0,
- "own_note": "No YouTube or Spotify release found for Move Your Body (Eiffel 65 remix), Love Is Not Enough, Soul Searching, Million Miles, Rise & Fall, Transforming or The Creation Of Art, so they are listed as unreleased."
+ "own_note": "No YouTube or Spotify release found for Move Your Body (Eiffel 65 remix), Soul Searching, Million Miles, Rise & Fall, Transforming or The Creation Of Art, so they are listed as unreleased. Love Is Not Enough came out on 20 Nov 2026. The Nukranox 2026 set is a fan recording (LoupSea, premiered 25 Oct 2026; date is the upload date) whose description gives a timestamped tracklist with titles only, kept as written."
 }
