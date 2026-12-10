@@ -50,7 +50,10 @@
      "Mutilator - ID"
     ]
    ],
-   "video": null,
+   "video": {
+    "id": "mI6JHcFb7b0",
+    "dur": "28:07"
+   },
    "cues": null
   },
   {
@@ -397,13 +400,26 @@
    "date_guess": true
   },
   {
-   "event": "Mutilator pres. RAVE REACTOR (full set) @ REBiRTH Festival 2026",
-   "date": "2026-07-13",
-   "url": "https://www.youtube.com/watch?v=9hUlpG2eK8Y",
+   "event": "MUTILATOR #CREAMFIELDS CHILE 2026 4K ALTERNATIVE STAGE",
+   "date": "2026-11-15",
+   "url": "https://www.youtube.com/watch?v=IAwOv-byJ-4",
    "tracks": [],
    "video": {
-    "id": "9hUlpG2eK8Y",
-    "dur": "30:33"
+    "id": "IAwOv-byJ-4",
+    "dur": "59:11"
+   },
+   "cues": null,
+   "extra": true,
+   "date_guess": true
+  },
+  {
+   "event": "Mutilator (near full set) @ Rauwe Kicks 2026",
+   "date": "2026-10-23",
+   "url": "https://www.youtube.com/watch?v=gJbKVNNKULE",
+   "tracks": [],
+   "video": {
+    "id": "gJbKVNNKULE",
+    "dur": "41:36"
    },
    "cues": null,
    "extra": true,
@@ -1065,6 +1081,75 @@
     "channel": "Dirty Workz",
     "dur": 145
    }
+  },
+  {
+   "artist": "The Saints & Mutilator",
+   "title": "KICKPONG",
+   "plays": 0,
+   "sets": [],
+   "spotify": "https://open.spotify.com/track/4gwCiRljRZCWp2oqCBW8GJ",
+   "sp": "4gwCiRljRZCWp2oqCBW8GJ",
+   "album": {
+    "id": "7JqplJtsiA0oypELsRAkXu",
+    "name": "KICKPONG",
+    "type": "single"
+   },
+   "release_date": "2026-10-23",
+   "yt": {
+    "id": "N0qcRMoo5sQ",
+    "channel": "Dirty Workz",
+    "dur": 145
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/4gwCiRljRZCWp2oqCBW8GJ",
+   "sp_title": "The Saints, Mutilator - KICKPONG",
+   "new": true
+  },
+  {
+   "artist": "Mutilator",
+   "title": "PSYCHEDELICS (REACTIVATED)",
+   "plays": 0,
+   "sets": [],
+   "spotify": "https://open.spotify.com/track/0k9NM92azSLBGmDjcrrEfh",
+   "sp": "0k9NM92azSLBGmDjcrrEfh",
+   "album": {
+    "id": "44ZnqejbYqzBSZK2Dg1KcI",
+    "name": "Rave Reactor EP",
+    "type": "ep"
+   },
+   "release_date": "2026-11-27",
+   "yt": {
+    "id": "XZiHPUNyXXs",
+    "channel": "Dirty Workz",
+    "dur": 135
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/0k9NM92azSLBGmDjcrrEfh",
+   "sp_title": "Mutilator - PSYCHEDELICS (REACTIVATED)",
+   "new": true
+  },
+  {
+   "artist": "Mutilator ft. Sovereign King",
+   "title": "FIRE (REACTIVATED)",
+   "plays": 0,
+   "sets": [],
+   "spotify": "https://open.spotify.com/track/7pDBpmIgBXF8BJ4DPk0cNr",
+   "sp": "7pDBpmIgBXF8BJ4DPk0cNr",
+   "album": {
+    "id": "44ZnqejbYqzBSZK2Dg1KcI",
+    "name": "Rave Reactor EP",
+    "type": "ep"
+   },
+   "release_date": "2026-11-27",
+   "yt": {
+    "id": "KMu8c7LW5v4",
+    "channel": "Dirty Workz",
+    "dur": 101
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/7pDBpmIgBXF8BJ4DPk0cNr",
+   "sp_title": "Mutilator, Sovereign King - FIRE (REACTIVATED)",
+   "new": true
   }
  ],
  "unreleased": [
@@ -1636,5 +1721,5 @@
   }
  ],
  "unknown_ids": 0,
- "own_note": "The Defqon.1 2026 YouTube recording is listed as its own set because it couldn't be confirmed as The Gathering (Indigo) set. No recording found yet for Supremacy 2026."
+ "own_note": "The Defqon.1 2026 YouTube recording is listed as its own set because it couldn't be confirmed as The Gathering (Indigo) set. The Supremacy 2026 Rave Reactor set now has a fan recording (RAWIEEE). Two newer fan recordings without tracklists are added: Rauwe Kicks 2026 (uploaded 23 Oct) and Creamfields Chile 2026 (uploaded 15 Nov); dates are upload dates. The REBiRTH 2026 fan recording was dropped to keep the list short. The Rave Reactor EP (27 Nov 2026) also carries BOUNCE, DREAMING, HALO and KICKPONG, already listed from their singles."
 }

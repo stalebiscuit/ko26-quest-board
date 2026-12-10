@@ -777,6 +777,28 @@
     "channel": "OneSeventy",
     "dur": 242
    }
+  },
+  {
+   "artist": "JTS & Jakka-B",
+   "title": "Reach Out",
+   "plays": 0,
+   "sets": [],
+   "spotify": "https://open.spotify.com/track/6NILjqWJZB0ah5RPZ4TB9c",
+   "sp": "6NILjqWJZB0ah5RPZ4TB9c",
+   "album": {
+    "id": "4plxS8oAdJSqIEfbppuC39",
+    "name": "Reach Out",
+    "type": "single"
+   },
+   "release_date": "2026-11-20",
+   "yt": {
+    "id": "zr_kGiWTTgk",
+    "channel": "OneSeventy",
+    "dur": 188
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/6NILjqWJZB0ah5RPZ4TB9c",
+   "sp_title": "JTS, Jakka-B - Reach Out"
   }
  ],
  "unreleased": [
@@ -980,5 +1002,5 @@
   }
  ],
  "unknown_ids": 0,
- "own_note": "Lists only tracks credited to JTS (solo, with Technikore, or remixes/edits by JTS); Technikore-only tracks from the shared sets are left out. 6 unidentified ID track(s) were left out."
+ "own_note": "Lists only tracks credited to JTS (solo, with Technikore, or remixes/edits by JTS); Technikore-only tracks from the shared sets are left out. 6 unidentified ID track(s) were left out. New since October: 'Reach Out' with Jakka-B (20 Nov). No new JTS set recording was found on YouTube. The unreleased tracks are still not on Spotify. December check (10 Dec 2026): 1001Tracklists could not be reached (bot check on every request), so newer 1001TL tracklists may be missing; Spotify and YouTube were re-checked."
 }

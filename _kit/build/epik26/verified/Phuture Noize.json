@@ -1473,6 +1473,54 @@
    "proof": "https://open.spotify.com/track/64bc7y8y5v0LjGSDVy6tAo",
    "sp_title": "Phuture Noize, B-Front - the solution - defqon.1 answers edit",
    "was": "unreleased"
+  },
+  {
+   "artist": "Phuture Noize",
+   "title": "The Four Elements (Official Decibel Outdoor 2026 Friday OST)",
+   "plays": 1,
+   "sets": [
+    0
+   ],
+   "spotify": "https://open.spotify.com/track/3wxqkBBKjvekBf4loHn0rj",
+   "sp": "3wxqkBBKjvekBf4loHn0rj",
+   "album": {
+    "id": "18GfRGoIQ71gGHjWihVy7i",
+    "name": "Four Elements (Decibel outdoor 2026 Friday O.S.T.)",
+    "type": "single"
+   },
+   "release_date": "2026-10-08",
+   "yt": {
+    "id": "zc6RomFzxIU",
+    "channel": "B2S and Phuture Noize",
+    "dur": 200
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/3wxqkBBKjvekBf4loHn0rj",
+   "sp_title": "Phuture Noize - Four Elements (Decibel outdoor 2026 Friday O.S.T.)",
+   "was": "unreleased"
+  },
+  {
+   "artist": "Phuture Noize & B-Front",
+   "title": "Last December",
+   "plays": 0,
+   "sets": [],
+   "spotify": "https://open.spotify.com/track/51U8UZx9Ccr8449uS2dc1t",
+   "sp": "51U8UZx9Ccr8449uS2dc1t",
+   "album": {
+    "id": "6Fon58sCLAbpaOk8TELlUr",
+    "name": "Last December",
+    "type": "single"
+   },
+   "release_date": "2026-12-03",
+   "yt": {
+    "id": "woRKItKts6c",
+    "channel": "B-Front and Phuture Noize",
+    "dur": 170
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/51U8UZx9Ccr8449uS2dc1t",
+   "sp_title": "Phuture Noize, B-Front - Last December",
+   "new": true
   }
  ],
  "unreleased": [
@@ -1581,30 +1629,6 @@
    "clip": null
   },
   {
-   "artist": "Phuture Noize",
-   "title": "The Four Elements (Official Decibel Outdoor 2026 Friday OST)",
-   "plays": 1,
-   "sets": [
-    0
-   ],
-   "kind": "unreleased",
-   "ref": {
-    "label": "The Surge, Mainstage, Decibel Outdoor Festival, Netherlands (2026-08-28)",
-    "url": "https://1001.tl/1w7bh821"
-   },
-   "checked": [
-    "spotify",
-    "soundcloud",
-    "youtube"
-   ],
-   "clip": {
-    "type": "youtube",
-    "url": "https://www.youtube.com/watch?v=n5elt03lauE",
-    "yt_id": "n5elt03lauE"
-   },
-   "note": "Deezer lists \"Four Elements (Decibel outdoor 2026 Friday O.S.T.)\" as a single dated 2026-10-08; not on Spotify yet (checked 2026-10-06)."
-  },
-  {
    "artist": "D-Block & S-te-Fan vs. High Voltage",
    "title": "Kingdom Shiverz (D-Block & S-te-Fan Mashup)",
    "plays": 1,
@@ -1659,5 +1683,5 @@
   }
  ],
  "unknown_ids": 0,
- "own_note": "The Decibel outdoor 2026 'The Surge' set has no full recording on YouTube, only a fan clip of the Four Elements show. 1001Tracklists could not be re-read (HTTP 401), so its 8-track list is kept as scraped. 'Four Elements' is dated 8 Oct 2026 on Deezer and is not on Spotify yet. The REBiRTH 2026 Evolution Special with D-Block & S-te-Fan has its tracklist and cues from the official upload."
+ "own_note": "No YouTube recording is confirmed as the Decibel outdoor 2026 'The Surge' set (there is a fan clip of the Four Elements show). 1001Tracklists could not be re-read (HTTP 401), so its 8-track list is kept as scraped. 'Four Elements' came out on 8 Oct 2026 and is now on Spotify. An official B2S upload 'Phuture Noize LIVE | Decibel outdoor 2026' (wuFBkmV5lCY, 42:15) exists but its description doesn't name the show, so it isn't attached to The Surge set. The REBiRTH 2026 Evolution Special with D-Block & S-te-Fan has its tracklist and cues from the official upload."
 }

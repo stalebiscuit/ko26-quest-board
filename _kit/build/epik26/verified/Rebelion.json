@@ -111,8 +111,12 @@
      "Rebelion - City Lights"
     ]
    ],
-   "video": null,
-   "cues": null
+   "video": {
+    "id": "wYbPI6hBvSQ",
+    "dur": "49:51"
+   },
+   "cues": null,
+   "video_note": "official B2S upload (uploaded 30 Oct 2026); no timestamps"
   },
   {
    "event": "Blue Stage, Defqon.1 Encore set, Netherlands",
@@ -490,29 +494,118 @@
    "video_note": "fan recording"
   },
   {
-   "event": "Rebelion: Uprising, Supremacy 2026 - Return To The Classics, Netherlands",
-   "date": "2026-02-25",
-   "url": "https://www.youtube.com/watch?v=TmZbaMXVfz0",
-   "tracks": [],
+   "event": "Rebelion: The Reveal (Defqon.1 2027 anthem reveal for DEDIQATED members), Q-dance",
+   "date": "2026-10-08",
+   "url": "https://www.youtube.com/watch?v=JmnRvy4dXHc",
+   "tracks": [
+    [
+     "01",
+     "Rebelion - City Lights"
+    ],
+    [
+     "02",
+     "Rebelion & Sub Zero Project - Save Me (vocal edit)"
+    ],
+    [
+     "03",
+     "Rebelion & Vertile - Numb"
+    ],
+    [
+     "04",
+     "Darren Styles - Save Me (Rebelion Remix)"
+    ],
+    [
+     "05",
+     "Rebelion & The Saints - Never Coming Down"
+    ],
+    [
+     "06",
+     "Rebelion & Vertile - Simulation"
+    ],
+    [
+     "07",
+     "Headhunterz & Wildstylez & Noisecontrollers - World Of Madness"
+    ],
+    [
+     "08",
+     "Rebelion - Vendetta"
+    ],
+    [
+     "09",
+     "D-Block & S-te-Fan ft. High Voltage - Shiverz"
+    ],
+    [
+     "10",
+     "Rebelion ft. Micah Martin - We Own The Night"
+    ],
+    [
+     "11",
+     "Rebelion & Sub Zero Project - Live Fast Die Young"
+    ],
+    [
+     "12",
+     "Headhunterz - Rock Civilization"
+    ],
+    [
+     "13",
+     "Rebelion - Aliens On Acid"
+    ],
+    [
+     "14",
+     "Rebelion & Dual Damage - Wickedest Bassline"
+    ],
+    [
+     "15",
+     "Rebelion & D-Block & S-te-Fan - Save The Day"
+    ],
+    [
+     "16",
+     "Rebelion & Warface - Filthy Rave"
+    ],
+    [
+     "17",
+     "Rebelion & Sub Sonik ft. LXCPR - Bring It On"
+    ]
+   ],
    "video": {
-    "id": "TmZbaMXVfz0",
-    "dur": "29:45"
+    "id": "JmnRvy4dXHc",
+    "dur": "47:33"
    },
-   "cues": null,
+   "cues": [
+    0,
+    157,
+    360,
+    580,
+    809,
+    925,
+    1109,
+    1238,
+    1440,
+    1548,
+    1750,
+    1873,
+    2010,
+    2158,
+    2311,
+    2508,
+    2680
+   ],
    "extra": true,
-   "date_guess": true
+   "date_guess": true,
+   "video_note": "official Q-dance upload (8 Oct 2026); tracklist and timestamps from the video description (first track listed as 00:00-01:00); no 1001Tracklists page could be reached"
   }
  ],
  "released": [
   {
    "artist": "Rebelion",
    "title": "City Lights",
-   "plays": 4,
+   "plays": 5,
    "sets": [
     0,
     1,
     2,
-    3
+    3,
+    6
    ],
    "spotify": "https://open.spotify.com/track/0eaqpzXj5l8QLfVqYOa6g4",
    "sp": "0eaqpzXj5l8QLfVqYOa6g4",
@@ -534,11 +627,12 @@
   {
    "artist": "Rebelion & Dual Damage",
    "title": "Wickedest Bassline",
-   "plays": 3,
+   "plays": 4,
    "sets": [
     1,
     2,
-    3
+    3,
+    6
    ],
    "spotify": "https://open.spotify.com/track/4Z3oqhMKii6FQtQD1gLfGR",
    "sp": "4Z3oqhMKii6FQtQD1gLfGR",
@@ -560,11 +654,12 @@
   {
    "artist": "Rebelion ft. Micah Martin",
    "title": "We Own The Night",
-   "plays": 3,
+   "plays": 4,
    "sets": [
     1,
     2,
-    3
+    3,
+    6
    ],
    "spotify": "https://open.spotify.com/track/5WWSbZExr3vkSX3G5ljBW7",
    "sp": "5WWSbZExr3vkSX3G5ljBW7",
@@ -586,10 +681,11 @@
   {
    "artist": "Rebelion & Vertile",
    "title": "Numb",
-   "plays": 2,
+   "plays": 3,
    "sets": [
     0,
-    3
+    3,
+    6
    ],
    "spotify": "https://open.spotify.com/track/5v5rbWpEf9toQLUmMo1JdW",
    "sp": "5v5rbWpEf9toQLUmMo1JdW",
@@ -611,10 +707,11 @@
   {
    "artist": "Rebelion",
    "title": "Aliens On Acid",
-   "plays": 2,
+   "plays": 3,
    "sets": [
     0,
-    3
+    3,
+    6
    ],
    "spotify": "https://open.spotify.com/track/08c99lwFzFldwKGzENxU5L",
    "sp": "08c99lwFzFldwKGzENxU5L",
@@ -632,6 +729,137 @@
    "source": "spotify",
    "proof": "https://open.spotify.com/track/08c99lwFzFldwKGzENxU5L",
    "sp_title": "Rebelion, Sarah Anglionin - Aliens On Acid"
+  },
+  {
+   "artist": "Rebelion & Warface",
+   "title": "Filthy Rave",
+   "plays": 3,
+   "sets": [
+    2,
+    3,
+    6
+   ],
+   "spotify": "https://open.spotify.com/track/4JaRupx6zn14ogukDrpDBT",
+   "sp": "4JaRupx6zn14ogukDrpDBT",
+   "album": {
+    "id": "7hxKX4sSm6q1QMxgKzqr7s",
+    "name": "Filthy Rave",
+    "type": "single"
+   },
+   "release_date": "2026-04-02",
+   "yt": {
+    "id": "0dMbomREZ5o",
+    "channel": "Dirty Workz and 3 more",
+    "dur": 185
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/4JaRupx6zn14ogukDrpDBT",
+   "sp_title": "Rebelion, Warface - Filthy Rave"
+  },
+  {
+   "artist": "Rebelion & Vertile",
+   "title": "Simulation",
+   "plays": 3,
+   "sets": [
+    2,
+    3,
+    6
+   ],
+   "spotify": "https://open.spotify.com/track/0uMkce7O8W07q95LvdEwAH",
+   "sp": "0uMkce7O8W07q95LvdEwAH",
+   "album": {
+    "id": "5jO6Y05Nd1G36HARl7vria",
+    "name": "Simulation",
+    "type": "single"
+   },
+   "release_date": "2022-03-24",
+   "yt": {
+    "id": "uMhhbLh__FA",
+    "channel": "Dirty Workz",
+    "dur": 232
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/0uMkce7O8W07q95LvdEwAH",
+   "sp_title": "Rebelion, Vertile - Simulation"
+  },
+  {
+   "artist": "Rebelion",
+   "title": "Vendetta (X-Qlusive OST)",
+   "plays": 3,
+   "sets": [
+    2,
+    3,
+    6
+   ],
+   "spotify": "https://open.spotify.com/track/7hUjxqqihtkNajd5pGFaut",
+   "sp": "7hUjxqqihtkNajd5pGFaut",
+   "album": {
+    "id": "07YoVUzYhdzlJvKeIriPTV",
+    "name": "Vendetta (X-Qlusive OST)",
+    "type": "single"
+   },
+   "release_date": "2023-01-19",
+   "yt": {
+    "id": "k_cZRdLR8rk",
+    "channel": "Q-dance Music",
+    "dur": 224
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/7hUjxqqihtkNajd5pGFaut",
+   "sp_title": "Rebelion - Vendetta - X-Qlusive OST"
+  },
+  {
+   "artist": "D-Block & S-te-Fan & Rebelion",
+   "title": "Save The Day",
+   "plays": 3,
+   "sets": [
+    2,
+    3,
+    6
+   ],
+   "spotify": "https://open.spotify.com/track/5fV5P3x6dptmriIeLRLrOz",
+   "sp": "5fV5P3x6dptmriIeLRLrOz",
+   "album": {
+    "id": "5RVFxweBwqpvWgReuNp82Q",
+    "name": "Save The Day",
+    "type": "single"
+   },
+   "release_date": "2026-02-20",
+   "yt": {
+    "id": "y-tpOydx6SI",
+    "channel": "Dirty Workz and 3 more",
+    "dur": 200
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/5fV5P3x6dptmriIeLRLrOz",
+   "sp_title": "D-Block & S-te-Fan, Rebelion, Jordan Jade - Save The Day"
+  },
+  {
+   "artist": "Rebelion & The Dark Horror",
+   "title": "SLEEP LESS",
+   "plays": 3,
+   "sets": [
+    1,
+    2,
+    3
+   ],
+   "spotify": "https://open.spotify.com/track/4mr5Bik1vkbgaIpMUr3FAh",
+   "sp": "4mr5Bik1vkbgaIpMUr3FAh",
+   "album": {
+    "id": "5pkExkGjKdZUKYV4YQUL5Y",
+    "name": "SLEEP LESS",
+    "type": "single"
+   },
+   "release_date": "2026-11-20",
+   "yt": {
+    "id": "XltdPKpmKbc",
+    "channel": "Dirty Workz",
+    "dur": 180
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/4mr5Bik1vkbgaIpMUr3FAh",
+   "sp_title": "Rebelion, The Dark Horror - SLEEP LESS",
+   "note": "played as an ID ('SLEEPLESS') in 2026 sets; released 20 Nov 2026"
   },
   {
    "artist": "Rebelion ft. Micah Martin",
@@ -657,31 +885,6 @@
    "source": "spotify",
    "proof": "https://open.spotify.com/track/0P7H5eHGd7yNniASl63Dnd",
    "sp_title": "Rebelion, Micah Martin - The Loudest City (Decibel outdoor 2026 Anthem)"
-  },
-  {
-   "artist": "Rebelion & Warface",
-   "title": "Filthy Rave",
-   "plays": 2,
-   "sets": [
-    2,
-    3
-   ],
-   "spotify": "https://open.spotify.com/track/4JaRupx6zn14ogukDrpDBT",
-   "sp": "4JaRupx6zn14ogukDrpDBT",
-   "album": {
-    "id": "7hxKX4sSm6q1QMxgKzqr7s",
-    "name": "Filthy Rave",
-    "type": "single"
-   },
-   "release_date": "2026-04-02",
-   "yt": {
-    "id": "0dMbomREZ5o",
-    "channel": "Dirty Workz and 3 more",
-    "dur": 185
-   },
-   "source": "spotify",
-   "proof": "https://open.spotify.com/track/4JaRupx6zn14ogukDrpDBT",
-   "sp_title": "Rebelion, Warface - Filthy Rave"
   },
   {
    "artist": "Rebelion",
@@ -784,31 +987,6 @@
    "sp_title": "Rebelion, Vertile - SIMU FKN LATION"
   },
   {
-   "artist": "Rebelion & Vertile",
-   "title": "Simulation",
-   "plays": 2,
-   "sets": [
-    2,
-    3
-   ],
-   "spotify": "https://open.spotify.com/track/0uMkce7O8W07q95LvdEwAH",
-   "sp": "0uMkce7O8W07q95LvdEwAH",
-   "album": {
-    "id": "5jO6Y05Nd1G36HARl7vria",
-    "name": "Simulation",
-    "type": "single"
-   },
-   "release_date": "2022-03-24",
-   "yt": {
-    "id": "uMhhbLh__FA",
-    "channel": "Dirty Workz",
-    "dur": 232
-   },
-   "source": "spotify",
-   "proof": "https://open.spotify.com/track/0uMkce7O8W07q95LvdEwAH",
-   "sp_title": "Rebelion, Vertile - Simulation"
-  },
-  {
    "artist": "Rebelion & TOZA",
    "title": "ZAAG 'N' NIGHT",
    "plays": 2,
@@ -834,56 +1012,6 @@
    "sp_title": "Rebelion, TOZA - ZAAG 'N' NIGHT"
   },
   {
-   "artist": "Rebelion",
-   "title": "Vendetta (X-Qlusive OST)",
-   "plays": 2,
-   "sets": [
-    2,
-    3
-   ],
-   "spotify": "https://open.spotify.com/track/7hUjxqqihtkNajd5pGFaut",
-   "sp": "7hUjxqqihtkNajd5pGFaut",
-   "album": {
-    "id": "07YoVUzYhdzlJvKeIriPTV",
-    "name": "Vendetta (X-Qlusive OST)",
-    "type": "single"
-   },
-   "release_date": "2023-01-19",
-   "yt": {
-    "id": "k_cZRdLR8rk",
-    "channel": "Q-dance Music",
-    "dur": 224
-   },
-   "source": "spotify",
-   "proof": "https://open.spotify.com/track/7hUjxqqihtkNajd5pGFaut",
-   "sp_title": "Rebelion - Vendetta - X-Qlusive OST"
-  },
-  {
-   "artist": "D-Block & S-te-Fan & Rebelion",
-   "title": "Save The Day",
-   "plays": 2,
-   "sets": [
-    2,
-    3
-   ],
-   "spotify": "https://open.spotify.com/track/5fV5P3x6dptmriIeLRLrOz",
-   "sp": "5fV5P3x6dptmriIeLRLrOz",
-   "album": {
-    "id": "5RVFxweBwqpvWgReuNp82Q",
-    "name": "Save The Day",
-    "type": "single"
-   },
-   "release_date": "2026-02-20",
-   "yt": {
-    "id": "y-tpOydx6SI",
-    "channel": "Dirty Workz and 3 more",
-    "dur": 200
-   },
-   "source": "spotify",
-   "proof": "https://open.spotify.com/track/5fV5P3x6dptmriIeLRLrOz",
-   "sp_title": "D-Block & S-te-Fan, Rebelion, Jordan Jade - Save The Day"
-  },
-  {
    "artist": "Dual Damage",
    "title": "Burning Down (Rebelion Edit)",
    "plays": 2,
@@ -904,6 +1032,56 @@
    "proof": "https://open.spotify.com/track/2uB418Hv3XFco3PhyXRZnk",
    "sp_title": "Dual Damage, Rebelion - Burning Down - Rebelion Edit",
    "was": "unreleased"
+  },
+  {
+   "artist": "Sub Sonik & Rebelion ft. LXCPR",
+   "title": "Bring It On",
+   "plays": 2,
+   "sets": [
+    2,
+    6
+   ],
+   "spotify": "https://open.spotify.com/track/21tCvd4sh6V6Sty7nNbhhD",
+   "sp": "21tCvd4sh6V6Sty7nNbhhD",
+   "album": {
+    "id": "75SsA81hgqe60rDiGfWmfB",
+    "name": "Hardstyle The Ultimate Collection Best Of 2018",
+    "type": "album"
+   },
+   "release_date": "2018-11-30",
+   "yt": {
+    "id": "TEiTiLCeaq0",
+    "channel": "Rebelion - Topic",
+    "dur": 281
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/21tCvd4sh6V6Sty7nNbhhD",
+   "sp_title": "Rebelion, Sub Sonik - Bring It On"
+  },
+  {
+   "artist": "Rebelion & The Saints ft. Sarah Anglionin",
+   "title": "Never Coming Down",
+   "plays": 2,
+   "sets": [
+    2,
+    6
+   ],
+   "spotify": "https://open.spotify.com/track/4TwKJPjpGOdSJoKAznlJ36",
+   "sp": "4TwKJPjpGOdSJoKAznlJ36",
+   "album": {
+    "id": "54jYZZtZmfmkSD39VUBvdr",
+    "name": "Never Coming Down",
+    "type": "single"
+   },
+   "release_date": "2026-07-17",
+   "yt": {
+    "id": "NxingONyiyg",
+    "channel": "Rebelion - Topic",
+    "dur": 221
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/4TwKJPjpGOdSJoKAznlJ36",
+   "sp_title": "Rebelion, The Saints, Sarah Anglionin - Never Coming Down"
   },
   {
    "artist": "2 Unlimited",
@@ -930,30 +1108,6 @@
    "sp_title": "2 Unlimited - No Limit - Extended"
   },
   {
-   "artist": "Sub Sonik & Rebelion ft. LXCPR",
-   "title": "Bring It On",
-   "plays": 1,
-   "sets": [
-    2
-   ],
-   "spotify": "https://open.spotify.com/track/21tCvd4sh6V6Sty7nNbhhD",
-   "sp": "21tCvd4sh6V6Sty7nNbhhD",
-   "album": {
-    "id": "75SsA81hgqe60rDiGfWmfB",
-    "name": "Hardstyle The Ultimate Collection Best Of 2018",
-    "type": "album"
-   },
-   "release_date": "2018-11-30",
-   "yt": {
-    "id": "TEiTiLCeaq0",
-    "channel": "Rebelion - Topic",
-    "dur": 281
-   },
-   "source": "spotify",
-   "proof": "https://open.spotify.com/track/21tCvd4sh6V6Sty7nNbhhD",
-   "sp_title": "Rebelion, Sub Sonik - Bring It On"
-  },
-  {
    "artist": "Rebelion & Sub Sonik ft. LXCPR",
    "title": "Alternative Rush",
    "plays": 1,
@@ -976,30 +1130,6 @@
    "source": "spotify",
    "proof": "https://open.spotify.com/track/7mkqtJT64b7DqVmsleEItj",
    "sp_title": "Rebelion, Sub Sonik, LXCPR - Alternative Rush"
-  },
-  {
-   "artist": "Rebelion & The Saints ft. Sarah Anglionin",
-   "title": "Never Coming Down",
-   "plays": 1,
-   "sets": [
-    2
-   ],
-   "spotify": "https://open.spotify.com/track/4TwKJPjpGOdSJoKAznlJ36",
-   "sp": "4TwKJPjpGOdSJoKAznlJ36",
-   "album": {
-    "id": "54jYZZtZmfmkSD39VUBvdr",
-    "name": "Never Coming Down",
-    "type": "single"
-   },
-   "release_date": "2026-07-17",
-   "yt": {
-    "id": "NxingONyiyg",
-    "channel": "Rebelion - Topic",
-    "dur": 221
-   },
-   "source": "spotify",
-   "proof": "https://open.spotify.com/track/4TwKJPjpGOdSJoKAznlJ36",
-   "sp_title": "Rebelion, The Saints, Sarah Anglionin - Never Coming Down"
   },
   {
    "artist": "Rebelion",
@@ -1139,6 +1269,28 @@
    "proof": "https://open.spotify.com/track/205jpnzMtECikRHuYYtovT",
    "sp_title": "Rebelion, Mutilator - Don't FK With Us",
    "new": true
+  },
+  {
+   "artist": "Da Tweekaz & Rebelion",
+   "title": "This Feeling",
+   "plays": 0,
+   "sets": [],
+   "spotify": "https://open.spotify.com/track/6k7UlqkMHBhdcgbEqum62k",
+   "sp": "6k7UlqkMHBhdcgbEqum62k",
+   "album": {
+    "id": "21ErRWoB4IH5DIWfpU6ajn",
+    "name": "This Feeling",
+    "type": "single"
+   },
+   "release_date": "2026-10-16",
+   "yt": {
+    "id": "iFynMZtBZkU",
+    "channel": "Dirty Workz",
+    "dur": 230
+   },
+   "source": "spotify",
+   "proof": "https://open.spotify.com/track/6k7UlqkMHBhdcgbEqum62k",
+   "sp_title": "Da Tweekaz, Rebelion - This Feeling"
   }
  ],
  "unreleased": [
@@ -1184,31 +1336,6 @@
     "youtube"
    ],
    "clip": null
-  },
-  {
-   "artist": "Rebelion & The Dark Horror",
-   "title": "SLEEPLESS",
-   "plays": 3,
-   "sets": [
-    1,
-    2,
-    3
-   ],
-   "kind": "unreleased",
-   "ref": {
-    "label": "Mainstage, Decibel Outdoor Festival, Netherlands (2026-08-29)",
-    "url": "https://1001.tl/uqfy9b9"
-   },
-   "checked": [
-    "spotify",
-    "soundcloud",
-    "youtube"
-   ],
-   "clip": {
-    "type": "youtube",
-    "url": "https://www.youtube.com/watch?v=myP_9lD1Y4A",
-    "yt_id": "myP_9lD1Y4A"
-   }
   },
   {
    "artist": "Sub Zero Project & Rebelion",
@@ -1415,9 +1542,10 @@
   {
    "artist": "Darren Styles",
    "title": "Save Me (Rebelion Remix)",
-   "plays": 1,
+   "plays": 2,
    "sets": [
-    0
+    0,
+    6
    ],
    "kind": "unreleased",
    "ref": {
@@ -1631,5 +1759,5 @@
   }
  ],
  "unknown_ids": 0,
- "own_note": "The EPIK poster bills Rebelion with MWI ('Exclusive World Premiere'). No release, upload or tracklist for MWI was found on Spotify, YouTube or SoundCloud as of 6 Oct 2026. The Knockout 2026 video is a partial fan recording. The Decibel 2026 and Dropzone sets have no YouTube recording. The extra sets (Intents vs Warface, REBiRTH vs The Straikerz, Supremacy 'Uprising') have no tracklists."
+ "own_note": "The EPIK poster bills Rebelion with MWI ('Exclusive World Premiere'); HSU's set-time post calls it 'Mad Wae It Live'. As of 10 Dec 2026 no MWI release, upload or tracklist was found on Spotify or YouTube (the only 'Mad Wae It' tracks on Spotify are older songs by other artists), so it is still an unannounced premiere. New since October: 'SLEEP LESS' with The Dark Horror (20 Nov, played as an ID before) and 'This Feeling' with Da Tweekaz (16 Oct). The Decibel 2026 set now has the official B2S video; the Defqon.1 2027 'The Reveal' set (Q-dance, 8 Oct) is added with its tracklist from the video description. The Knockout 2026 video is a partial fan recording; the Dropzone set has no YouTube recording; the Intents vs Warface and REBiRTH vs The Straikerz sets have no tracklists. 1001Tracklists could not be reached in the December check, so newer 1001TL tracklists may be missing."
 }
