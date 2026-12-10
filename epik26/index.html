@@ -851,13 +851,13 @@ function nowMin(){
 function renderChrome(){
   document.getElementById("hint").innerHTML = TIMED
     ? `<span><b>tap a set</b> for its tracks</span>${PICKS ? `<span><b>+</b> locks it into your run</span>` : ""}<span class="wide"><span class="k">KR</span> = a song you'll kick roll to</span><span>all times pm</span>`
-    : `<span><b>tap an act</b> for its tracks</span><span class="wide"><span class="k">KR</span> = a song you'll kick roll to</span><span>set times not out yet</span>`;
+    : `<span><b>tap an act</b> for its tracks</span><span class="wide"><span class="k">KR</span> = a song you'll kick roll to</span><span>set times on @eventshsu</span>`;
   document.getElementById("ttScroll").hidden = !TIMED;
   document.getElementById("lu").hidden = TIMED;
   document.getElementById("switch").hidden = !TIMED;
   document.getElementById("hudClashLbl").textContent = PICKS ? "clashes" : TIMED ? "stage" : "set times";
   document.getElementById("hudSetsLbl").textContent = PICKS ? "sets" : "acts";
-  document.getElementById("foot").innerHTML = (TIMED ? `set times from HSU Events' official ${esc(EDITION.name)} timetable. ` : `lineup from HSU Events' official ${esc(EDITION.name)} 2026 poster. set times aren't out yet, so the board shows the lineup for now. `)
+  document.getElementById("foot").innerHTML = (TIMED ? `set times from HSU Events' official ${esc(EDITION.name)} timetable. ` : `lineup from HSU Events' official ${esc(EDITION.name)} 2026 poster. set times are on HSU Events' socials; this board sticks to the lineup. `)
     + `tracklists from 1001Tracklists: each act's sets from the last 12 months, as IDed by the community, so an ${esc(EDITION.name)} set may differ. full tracks play from Spotify and the official YouTube uploads, with 30s Deezer previews where there isn't one. set videos are the recordings linked on 1001Tracklists, and cue times are community-added, so they can be a little out. ${POSTER ? "lineup poster and artist logos belong to HSU Events and the artists; sheet emblems are original artwork." : "emblems are original artwork, not official artist logos."} KR songs are saved in this browser only, so hit <b>Copy card</b> to keep a backup.`;
 }
 
